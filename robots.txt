@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /catalogo?q=
+Sitemap: https://tabaramaker.es/sitemap.xml
