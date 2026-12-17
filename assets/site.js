@@ -35,11 +35,11 @@
     document.querySelectorAll("[data-filter-group]").forEach((group) => {
       const key = group.dataset.filterGroup;
       group.addEventListener("click", (e) => {
-        const chip = e.target.closest(".chip"); if (!chip) return;
+        const chip = e.target.closest(".chip"); if (!chip || chip.classList.contains("chip-season")) return;
         e.preventDefault();
         state[key] = chip.dataset.value || "";
         group.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c === chip));
-        if (key === "cat") { const h = document.querySelector(".page-head h1"); if (h) h.textContent = chip.dataset.value ? `${chip.textContent} personalizados` : "Catálogo de regalos personalizados"; }
+        if (key === "cat") { const h = document.querySelector(".page-head h1"); if (h) h.textContent = chip.dataset.value ? (chip.dataset.title || `${chip.textContent} personalizados`) : "Catálogo de regalos personalizados"; }
         apply();
       });
     });

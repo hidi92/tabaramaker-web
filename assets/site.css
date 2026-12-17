@@ -272,3 +272,13 @@ svg { width: 1.2em; height: 1.2em; flex: none; }
 }
 .page-head + .sec-tight { padding-top: 8px; }
 .legal > p:first-child { margin-top: 0; font-size: 1.05rem; }
+/* Temporada destacada (Navidad, San Valentín...) */
+.season { background: linear-gradient(180deg, var(--soft), var(--cream)); border-block: 1px solid var(--line); }
+.season .eyebrow, .season-head .eyebrow { color: #b4443a; }
+.season .sec-head .sub { margin: .4em 0 0; }
+.season-head { background: linear-gradient(180deg, var(--soft), var(--cream)); padding-bottom: 28px; }
+.nav a.nav-season { color: #b4443a; font-weight: 700; }
+.chip-season { border-color: #b4443a; color: #b4443a; font-weight: 600; }
+.chip-season:hover { background: #b4443a; color: #fff; border-color: #b4443a; }
+.btn-season { background: #b4443a; border-color: #b4443a; }
+.btn-season:hover { background: #963830; border-color: #963830; }
